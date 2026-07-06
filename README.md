@@ -116,58 +116,45 @@ Restricted user login times using Active Directory Logon Hours.
 
 ## 📷 Screenshots
 
-### Server Dashboard
+<p align="center">
+  <img src="images/1.jpg" width="800">
+</p>
 
-![Server](images/server-dashboard.jpg)
+<p align="center">
+  <img src="images/2.jpg" width="800">
+</p>
 
----
+<p align="center">
+  <img src="images/3.jpg" width="800">
+</p>
 
-### Active Directory Structure
+<p align="center">
+  <img src="images/4.jpg" width="800">
+</p>
 
-![AD](images/active-directory-users.jpg)
+<p align="center">
+  <img src="images/5.jpg" width="800">
+</p>
 
----
+<p align="center">
+  <img src="images/6.jpg" width="800">
+</p>
 
-### Organizational Units
+<p align="center">
+  <img src="images/7.jpg" width="800">
+</p>
 
-![OU](images/ou-structure.jpg)
+<p align="center">
+  <img src="images/8.jpg" width="800">
+</p>
 
----
+<p align="center">
+  <img src="images/9.jpg" width="800">
+</p>
 
-### Group Policy
-
-![GPO](images/group-policy.jpg)
-
----
-
-### Shared Folder Permissions
-
-![Permissions](images/share-permissions.jpg)
-
----
-
-### Disk Quotas
-
-![Quota](images/disk-quota.jpg)
-
----
-
-### Shadow Copies
-
-![Shadow Copies](images/shadow-copies.jpg)
-
----
-
-### Remote Desktop Users
-
-![RDP](images/remote-desktop.jpg)
-
----
-
-### Logon Hours
-
-![Logon Hours](images/logon-hours.jpg)
-
+<p align="center">
+  <img src="images/10.jpg" width="800">
+</p>
 ---
 
 ## 📂 Project Structure
